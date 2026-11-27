@@ -1,31 +1,31 @@
-# 🌍 TravelLoop
+#  TravelLoop
 
 **TravelLoop** is a modern Android application designed for community travel coordination, ride-sharing, and peer-to-peer shopping assistance (**ShopLoop**). Travelers can publish their upcoming journeys, share available seats or luggage capacity, track live route progress, and help community members pick up and deliver shopping items along their route.
 
 ---
 
-## ✨ Key Features
+##  Key Features
 
-### 🚗 Ride & Journey Sharing
+###  Ride & Journey Sharing
 - **Publish & Discover Trips**: Create travel posts with origin, destination, intermediate stops, departure schedules, and contribution estimates.
 - **Interactive Maps & Routing**: Powered by Google Maps, Places API, and Directions API with route polylines and location pickers.
 - **Join Requests & Passenger Management**: Request to join trips, manage passenger approvals, and post trip announcements.
 - **Live Journey Dashboard**: Track real-time journey progress, stops, and schedule statuses.
 
-### 🛍️ ShopLoop (Peer-to-Peer Shopping Companion)
+###  ShopLoop (Peer-to-Peer Shopping Companion)
 - **3-Step Shopping Request Builder**: Create detailed shopping lists, specify pickup/delivery locations, and publish shopping requests.
 - **Helper Offers & Negotiations**: Travelers can offer to fulfill shopping requests and negotiate delivery fees or terms directly in-app.
 - **Saved Shopping Lists**: Save and reuse frequent shopping lists for quick publishing.
 - **Ratings & Reviews**: Mutual review system for both travel hosts/passengers and ShopLoop helpers.
 
-### 🔐 Authentication, Profiles & Localization
+###  Authentication, Profiles & Localization
 - **Supabase Auth & Biometric Login**: Secure email/OTP authentication with fingerprint/biometric quick sign-in.
 - **Rich User Profiles**: Manage favorite places, active posts, journey history, and public profiles.
 - **Multi-Language & Regional Support**: Localized UI supporting English (`en`), Arabic (`ar`), Bengali (`bn`), Hindi (`hi`), Malayalam (`ml`), and Urdu (`ur`).
 
 ---
 
-## 🛠️ Tech Stack & Architecture
+##  Tech Stack & Architecture
 
 - **Language**: [Kotlin](https://kotlinlang.org/)
 - **UI Framework**: [Jetpack Compose](https://developer.android.com/compose) (Material 3)
@@ -61,7 +61,7 @@ com.example.travelloop
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 - **Android Studio** Ladybug or newer
