@@ -1,0 +1,114 @@
+<resources>
+    <string name="app_name">Travel Loop</string>
+    <string name="tagline">Connecting People Already on the Move</string>
+    <string name="get_started">Get Started</string>
+    <string name="i_have_account">I have an account</string>
+    <string name="skip">Skip</string>
+    <string name="next">Next</string>
+    <string name="login">Login</string>
+    <string name="signup">Sign Up</string>
+    <string name="email_username">Email or Username</string>
+    <string name="mpin">6-Digit MPIN</string>
+    <string name="home">Home</string>
+    <string name="explore">Explore</string>
+    <string name="activity">Activity</string>
+    <string name="profile">Profile</string>
+    <string name="create">Create</string>
+    <string name="offer_travel">Offer Travel</string>
+    <string name="need_travel">Need Travel</string>
+
+    <!-- Home Screen -->
+    <string name="good_morning">Good morning</string>
+    <string name="good_afternoon">Good afternoon</string>
+    <string name="good_evening">Good evening</string>
+    <string name="good_night">Good night</string>
+    <string name="where_today">Where does today take you?</string>
+    <string name="locating">Locating...</string>
+    <string name="location_unavailable">Location unavailable</string>
+    <string name="fix">Fix</string>
+    <string name="where_go">Where do you want to go?</string>
+    <string name="from">FROM</string>
+    <string name="current_location">Current Location</string>
+    <string name="to">TO</string>
+    <string name="choose_destination">Choose destination</string>
+    <string name="today">Today</string>
+    <string name="tomorrow">Tomorrow</string>
+    <string name="flexible_time">Flexible time</string>
+    <string name="find_matches">Find Matches</string>
+    <string name="what_help">What can we help with?</string>
+    <string name="view_all">View all</string>
+    <string name="shared_travel">Shared Travel</string>
+    <string name="parcel_delivery">Parcel Delivery</string>
+    <string name="shopping">Shopping</string>
+    <string name="on_the_move">Already on the move?</string>
+    <string name="share_route">Share a route, request help, or post an update.</string>
+    <string name="nearby_matches">Nearby community matches</string>
+
+    <!-- Explore Screen -->
+    <string name="explore_connections">Explore connections</string>
+    <string name="journeys_way">Journeys moving your way</string>
+    <string name="search_placeholder">Search routes, places, or people</string>
+    <string name="all">All</string>
+    <string name="travel">Travel</string>
+    <string name="parcel">Parcel</string>
+    <string name="other">Other</string>
+    <string name="helpful_matches">%1$d helpful matches</string>
+    <string name="sorted_by">Sorted by %1$s</string>
+    <string name="live_filters">Live filters</string>
+    <string name="no_matches">No matches found</string>
+
+    <!-- Post Details -->
+    <string name="overview">Overview</string>
+    <string name="route">Route</string>
+    <string name="people">People</string>
+    <string name="upcoming">Upcoming</string>
+    <string name="request_to_join">Request to Join</string>
+    <string name="request_pending">Request Pending</string>
+    <string name="accepted">Accepted</string>
+    <string name="declined">Declined</string>
+    <string name="manage_journey">Manage Journey</string>
+    <string name="about_journey">About this journey</string>
+    <string name="travel_preferences">Travel preferences</string>
+    <string name="live_updates_enabled">Live journey updates enabled</string>
+    <string name="track_progress">Track progress in real-time once the journey starts.</string>
+    <string name="journey_stops">Journey stops</string>
+    <string name="capacity_info">Capacity info</string>
+    <string name="seats_available_count">%1$d seats available</string>
+    <string name="total_capacity">Total capacity %1$d seats</string>
+
+    <!-- Create Post -->
+    <string name="what_to_do">What would you like to do?</string>
+    <string name="create_post_desc">Create a post for a journey, helpful request, or community update.</string>
+    <string name="role_banner_text">You can offer and request help—there are no permanent travel roles.</string>
+    <string name="new_post">New %1$s %2$s</string>
+    <string name="start_point">Start Point</string>
+    <string name="end_point">End Point</string>
+    <string name="date">Date</string>
+    <string name="time">Time</string>
+    <string name="vehicle_pref">Vehicle &amp; Preferences</string>
+    <string name="car_model">Car Model (e.g. Toyota Camry)</string>
+    <string name="seats_available_label">Seats Available</string>
+    <string name="contribution_label">Suggested Contribution (e.g. OMR 3.000)</string>
+    <string name="ac_label">Air Conditioned (AC)</string>
+    <string name="journey_desc">Journey Description</string>
+    <string name="post_to_community">Post to Community</string>
+
+    <!-- Activity -->
+    <string name="requests">Requests</string>
+    <string name="matched">Matched</string>
+    <string name="journeys">Journeys</string>
+    <string name="requests_received">Requests Received</string>
+    <string name="requests_sent">Requests Sent</string>
+    <string name="journey_confirmed">Journey Confirmed</string>
+    <string name="active">Active</string>
+    <string name="history">History</string>
+    <string name="no_requests">No requests yet</string>
+    <string name="no_matches_yet">No matches yet</string>
+    <string name="no_journeys">No journeys yet</string>
+    <string name="accept">Accept</string>
+    <string name="decline">Decline</string>
+    <string name="contact_user">Contact User</string>
+    <string name="view_live_journey">View Live Journey</string>
+    <string name="activity_hidden">Activity hidden</string>
+    <string name="undo">Undo</string>
+</resources>

@@ -1,0 +1,114 @@
+<resources>
+    <string name="app_name">Travel Loop</string>
+    <string name="tagline">تواصل مع الأشخاص المتحركين بالفعل</string>
+    <string name="get_started">ابدأ الآن</string>
+    <string name="i_have_account">لدي حساب</string>
+    <string name="skip">تخطى</string>
+    <string name="next">التالي</string>
+    <string name="login">تسجيل الدخول</string>
+    <string name="signup">إنشاء حساب</string>
+    <string name="email_username">البريد الإلكتروني أو اسم المستخدم</string>
+    <string name="mpin">رمز MPIN المكون من 6 أرقام</string>
+    <string name="home">الرئيسية</string>
+    <string name="explore">استكشاف</string>
+    <string name="activity">النشاط</string>
+    <string name="profile">الملف الشخصي</string>
+    <string name="create">إنشاء</string>
+    <string name="offer_travel">عرض رحلة</string>
+    <string name="need_travel">طلب رحلة</string>
+
+    <!-- Home Screen -->
+    <string name="good_morning">صباح الخير</string>
+    <string name="good_afternoon">مساء الخير</string>
+    <string name="good_evening">مساء الخير</string>
+    <string name="good_night">تصبح على خير</string>
+    <string name="where_today">إلى أين ستذهب اليوم؟</string>
+    <string name="locating">جاري تحديد الموقع...</string>
+    <string name="location_unavailable">الموقع غير متاح</string>
+    <string name="fix">إصلاح</string>
+    <string name="where_go">أين تريد الذهاب؟</string>
+    <string name="from">من</string>
+    <string name="current_location">الموقع الحالي</string>
+    <string name="to">إلى</string>
+    <string name="choose_destination">اختر الوجهة</string>
+    <string name="today">اليوم</string>
+    <string name="tomorrow">غداً</string>
+    <string name="flexible_time">وقت مرن</string>
+    <string name="find_matches">البحث عن تطابقات</string>
+    <string name="what_help">كيف يمكننا المساعدة؟</string>
+    <string name="view_all">عرض الكل</string>
+    <string name="shared_travel">سفر مشترك</string>
+    <string name="parcel_delivery">توصيل طرود</string>
+    <string name="shopping">تسوق</string>
+    <string name="on_the_move">بالفعل في الطريق؟</string>
+    <string name="share_route">شارك مسارك، اطلب مساعدة، أو انشر تحديثاً.</string>
+    <string name="nearby_matches">تطابقات مجتمعية قريبة</string>
+
+    <!-- Explore Screen -->
+    <string name="explore_connections">استكشاف الاتصالات</string>
+    <string name="journeys_way">رحلات في طريقك</string>
+    <string name="search_placeholder">البحث عن مسارات، أماكن، أو أشخاص</string>
+    <string name="all">الكل</string>
+    <string name="travel">سفر</string>
+    <string name="parcel">طرود</string>
+    <string name="other">آخر</string>
+    <string name="helpful_matches">%1$d تطابقات مفيدة</string>
+    <string name="sorted_by">مرتب حسب %1$s</string>
+    <string name="live_filters">فلاتر مباشرة</string>
+    <string name="no_matches">لم يتم العثور على تطابقات</string>
+
+    <!-- Post Details -->
+    <string name="overview">نظرة عامة</string>
+    <string name="route">المسار</string>
+    <string name="people">الأشخاص</string>
+    <string name="upcoming">قادم</string>
+    <string name="request_to_join">طلب انضمام</string>
+    <string name="request_pending">الطلب قيد الانتظار</string>
+    <string name="accepted">تم القبول</string>
+    <string name="declined">تم الرفض</string>
+    <string name="manage_journey">إدارة الرحلة</string>
+    <string name="about_journey">عن هذه الرحلة</string>
+    <string name="travel_preferences">تفضيلات السفر</string>
+    <string name="live_updates_enabled">تحديثات الرحلة المباشرة مفعلة</string>
+    <string name="track_progress">تتبع التقدم في الوقت الفعلي بمجرد بدء الرحلة.</string>
+    <string name="journey_stops">توقفات الرحلة</string>
+    <string name="capacity_info">معلومات السعة</string>
+    <string name="seats_available_count">%1$d مقاعد متاحة</string>
+    <string name="total_capacity">السعة الإجمالية %1$d مقاعد</string>
+
+    <!-- Create Post -->
+    <string name="what_to_do">ماذا تود أن تفعل؟</string>
+    <string name="create_post_desc">أنشئ منشوراً لرحلة، طلب مساعدة، أو تحديث مجتمعي.</string>
+    <string name="role_banner_text">يمكنك العرض وطلب المساعدة—لا توجد أدوار سفر دائمة.</string>
+    <string name="new_post">منشور %1$s %2$s جديد</string>
+    <string name="start_point">نقطة البداية</string>
+    <string name="end_point">نقطة النهاية</string>
+    <string name="date">التاريخ</string>
+    <string name="time">الوقت</string>
+    <string name="vehicle_pref">المركبة والتفضيلات</string>
+    <string name="car_model">موديل السيارة (مثلاً تويوتا كامري)</string>
+    <string name="seats_available_label">المقاعد المتاحة</string>
+    <string name="contribution_label">المساهمة المقترحة (مثلاً 3.000 ر.ع)</string>
+    <string name="ac_label">مكيف هواء (AC)</string>
+    <string name="journey_desc">وصف الرحلة</string>
+    <string name="post_to_community">نشر للمجتمع</string>
+
+    <!-- Activity -->
+    <string name="requests">الطلبات</string>
+    <string name="matched">تم المطابقة</string>
+    <string name="journeys">الرحلات</string>
+    <string name="requests_received">الطلبات المستلمة</string>
+    <string name="requests_sent">الطلبات المرسلة</string>
+    <string name="journey_confirmed">تم تأكيد الرحلة</string>
+    <string name="active">نشط</string>
+    <string name="history">السجل</string>
+    <string name="no_requests">لا توجد طلبات بعد</string>
+    <string name="no_matches_yet">لا توجد مطابقات بعد</string>
+    <string name="no_journeys">لا توجد رحلات بعد</string>
+    <string name="accept">قبول</string>
+    <string name="decline">رفض</string>
+    <string name="contact_user">الاتصال بالمستخدم</string>
+    <string name="view_live_journey">عرض الرحلة المباشرة</string>
+    <string name="activity_hidden">تم إخفاء النشاط</string>
+    <string name="undo">تراجع</string>
+</resources>

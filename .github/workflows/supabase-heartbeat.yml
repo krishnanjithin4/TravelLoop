@@ -1,0 +1,31 @@
+name: Supabase Health Check & Daily Heartbeat
+
+on:
+  schedule:
+    # Runs daily at 04:00 UTC
+    - cron: '0 4 * * *'
+  workflow_dispatch:
+
+jobs:
+  ping-supabase:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping Supabase REST API Health Check
+        run: |
+          echo "Sending Daily Supabase Heartbeat..."
+          URL="https://jabsvljmccovqkycvboh.supabase.co/rest/v1/posts?select=id&limit=1"
+          KEY="sb_publishable_uq8b_1IIasoDF9mdrn4jig_5GeAkWlz"
+          
+          RESPONSE=$(curl -s -w "\n%{http_code}" -X GET "$URL" \
+            -H "apikey: $KEY" \
+            -H "Authorization: Bearer $KEY")
+          
+          HTTP_STATUS=$(echo "$RESPONSE" | tail -n 1)
+          echo "Supabase HTTP Status: $HTTP_STATUS"
+          
+          if [ "$HTTP_STATUS" -eq 200 ] || [ "$HTTP_STATUS" -eq 206 ]; then
+            echo "Supabase Database is HEALTHY and ACTIVE!"
+          else
+            echo "Supabase Heartbeat Ping Warning: HTTP Status $HTTP_STATUS"
+            exit 1
+          fi
